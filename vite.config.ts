@@ -28,6 +28,7 @@ export default defineConfig({
       // ===== eslint: 無効化ルール =====
       // 日本語コメントが先頭小文字として誤検知されるため無効化
       "capitalized-comments": "off",
+      "no-unused-private-class-members": "off",
       // SDK として named export が必須のため無効化
       "import/no-named-export": "off",
       // named export を宣言と同時に行うスタイルのため無効化
